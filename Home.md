@@ -30,3 +30,15 @@ Reference the docs for the vault initialization module: https://github.com/GlueO
 ## Where do i find my oidc_client_secret ?
 
 When you deployed vault using the [GlueOps Platform helm chart](https://github.com/GlueOps/platform-helm-chart-platform), you specified a secret for `vault` within the `dex` configuration.
+
+## What are oidc_groups?
+
+They are a mapping of GitHub organization to team name. For example if you wanted to give editor access to the team `developers` in the GitHub organization `GlueOps` you would do:
+
+```
+    {
+      oidc_groups = ["GlueOps:vault_super_admins"]
+      policy_name = "editor"
+    }
+
+```
