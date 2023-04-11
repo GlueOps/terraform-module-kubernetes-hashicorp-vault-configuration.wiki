@@ -29,4 +29,4 @@ Reference the docs for the vault initialization module: https://github.com/GlueO
 
 ## Where do i find my oidc_client_secret ?
 
-When you deployed vault using the [GlueOps Platform helm chart](https://github.com/GlueOps/platform-helm-chart-platform), you specified a secret for vault.
+When you deployed vault using the [GlueOps Platform helm chart](https://github.com/GlueOps/platform-helm-chart-platform), you specified a secret for `vault` within the `dex` configuration.
